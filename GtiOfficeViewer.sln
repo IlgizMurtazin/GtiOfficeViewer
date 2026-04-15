@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11612.150 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GtiOfficeViewer", "GtiOfficeViewer.csproj", "{7CD333A9-D262-4345-944D-94558C0966F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gti.Shared", "..\Gti.Shared\Gti.Shared.csproj", "{D35B7EC5-C6D0-3E03-565E-EECBD89AC583}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7CD333A9-D262-4345-944D-94558C0966F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CD333A9-D262-4345-944D-94558C0966F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CD333A9-D262-4345-944D-94558C0966F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CD333A9-D262-4345-944D-94558C0966F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D35B7EC5-C6D0-3E03-565E-EECBD89AC583}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D35B7EC5-C6D0-3E03-565E-EECBD89AC583}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D35B7EC5-C6D0-3E03-565E-EECBD89AC583}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D35B7EC5-C6D0-3E03-565E-EECBD89AC583}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {80FA4980-E7E3-4822-907E-236036688FFB}
+	EndGlobalSection
+EndGlobal
